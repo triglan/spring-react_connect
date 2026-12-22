@@ -1,6 +1,6 @@
-# 모험가의 식탁 — Spring Boot 메뉴 API × React 바이브 디자인
+# 모험가의 식탁 — Spring Boot 메뉴 API × React
 
-JPA 수업의 `chap06-spring-data-jpa` REST API 서버에, 바이브 디자인 & 바이브 코딩으로 만든 React 클라이언트(`menu-app`)를 연동한 실습이다.
+JPA 수업의 `chap06-spring-data-jpa` REST API 서버에, React 클라이언트(`menu-app`)를 연동한 실습이다.
 화면은 Montage(원티드 디자인 시스템) 토큰 위에 **"밤거리 여관 한편, 떠돌이 상인이 모험가에게 요리 카드를 파는 가게"** 라는 게임 테마를 얹었다.
 메뉴 하나가 도감 카드 한 장이고, 가격으로 레어도(일반·고급·희귀·영웅·전설)가 정해진다.
 
@@ -41,8 +41,7 @@ JPA 수업의 `chap06-spring-data-jpa` REST API 서버에, 바이브 디자인 &
 ```text
 ├─ chap06-spring-data-jpa/   REST API 서버 (Spring Boot, springdoc 적용)
 ├─ api-docs.json             /v3/api-docs 에서 내려받은 API 명세
-├─ AGENTS.md                 에이전트 지침 (1. 화면 디자인 규칙 / 2. 서버 통신 규칙)
-├─ CLAUDE.md                 @AGENTS.md 한 줄
+├─ docs/frontend-rules.md    프론트엔드 규칙 (1. 화면 디자인 / 2. 서버 통신)
 ├─ artboards/                화면 디자인 아트보드 원본 (8장)
 └─ menu-app/                 React 클라이언트
    ├─ design/montage.tokens.json   디자인 토큰 (Montage + 게임 테마 확장)
@@ -92,7 +91,7 @@ npm run dev
 
 - **디자인 토큰**: Montage(`montage-web-main`)에서 추출한 `montage.tokens.json` 을 재사용했다. 빠져 있던 모서리 값은 각 컴포넌트 `style.ts` 에서 모아 radius 17종으로 더했다.
 - **테마 확장**: 게임 테마용 색·그림자·글꼴·움직임(연출 시간·기울기 각도 포함)을 `color.game` · `shadow.game` · `fontFamily` · `motion` 으로 **토큰 파일에 먼저 추가**한 뒤 썼다. 기존 Montage 값은 바꾸지 않았다.
-- **화면 설계**: Claude 아티팩트 캔버스에 아트보드 8장을 그렸다. 원본 파일은 `artboards/` 에 있다.
+- **화면 설계**: 아트보드 8장으로 화면을 먼저 설계했다. 원본 파일은 `artboards/` 에 있다.
 
   | 아트보드 | 담긴 것 |
   |---|---|
@@ -105,12 +104,11 @@ npm run dev
   | 7. 연출 모음 | 입고 개봉, 불태우기, 기울기와 광택, 전설 금빛 테두리, 진열 등장, 카드 넘김, 촛불 일렁임 |
   | 8. 요리 계통 그림 | 하위 계통 9종 선 그림(한식·중식·일식·퓨전·커피·쥬스·기타·동양·서양)과 기본 접시 |
 
-  - 캔버스: <https://claude.ai/artifact/V7dM7WBdUXGzYCqSJKUjrU>
-  - `artboards/*.dc.html` 은 캔버스 전용 형식(Design Component)이라 브라우저로 바로 열면 반복·조건 부분이 그려지지 않는다. 화면은 위 캔버스에서 본다. `artboards/montage.css` 는 아트보드에서 쓴 토큰 사본이며 값은 `menu-app/src/tokens.css` 와 같다.
+  - `artboards/*.dc.html` 은 캔버스 전용 형식(Design Component)이라 브라우저로 바로 열면 반복·조건 부분이 그려지지 않는다. `artboards/montage.css` 는 아트보드에서 쓴 토큰 사본이며 값은 `menu-app/src/tokens.css` 와 같다.
 
-### 3. 에이전트로 React 앱 생성
+### 3. 프론트엔드 규칙
 
-`AGENTS.md` 를 두 층으로 나눠 에이전트가 같은 규칙으로 모든 화면을 만들게 했다.
+모든 화면이 같은 규칙을 따르도록 `docs/frontend-rules.md` 를 두 층으로 나눴다.
 
 | 층 | 내용 | 결정 요소 |
 |---|---|---|

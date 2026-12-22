@@ -3,7 +3,7 @@ montage-web-main/
 refference/
 
 # 로컬 도구 설정
-.claude/
+.cl*/
 
 # 공통
 node_modules/

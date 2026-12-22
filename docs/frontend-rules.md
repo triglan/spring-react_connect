@@ -1,4 +1,4 @@
-# 메뉴 관리 — 에이전트 지침
+# 메뉴 관리 — 프론트엔드 규칙
 
 Montage 디자인 토큰으로 화면을 만들고, 로컬 Spring Boot 메뉴 API와 연동하는 React 실습이다.
 API 명세의 기준은 프로젝트 루트의 `api-docs.json`이다.
@@ -44,7 +44,7 @@ src/
 
 ### 화면 테마 — 모험가의 식탁
 
-- 컨셉은 "밤거리 여관 한편, 떠돌이 상인이 모험가에게 요리 카드를 파는 가게"다. 기준 화면은 아트보드(claude.ai/artifact/V7dM7WBdUXGzYCqSJKUjrU)다.
+- 컨셉은 "밤거리 여관 한편, 떠돌이 상인이 모험가에게 요리 카드를 파는 가게"다. 기준 화면은 `artboards/`의 아트보드다.
 - 색은 `--color-game-*`, 그림자는 `--shadow-game-*`, 글꼴은 `--font-family-*`, 움직임은 `--motion-*` 토큰을 쓴다. Montage의 `semantic` 색은 쓰지 않는다.
 - 제목·카드 이름·대화창 제목은 `--font-family-display`(Hahmlet), 나머지는 `--font-family-body`다.
 - 메뉴 하나는 도감 카드 한 장이다. 레어도는 `menuPrice`로 화면에서 계산한다: 일반 ~4,999 / 고급 5,000~7,999 / 희귀 8,000~11,999 / 영웅 12,000~19,999 / 전설 20,000~.

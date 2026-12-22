@@ -1,4 +1,4 @@
-// 레어도는 서버 데이터가 아니라 menuPrice 로 화면에서 계산한다. (AGENTS.md 화면 테마)
+// 레어도는 서버 데이터가 아니라 menuPrice 로 화면에서 계산한다. (docs/frontend-rules.md 화면 테마)
 const tiers = [
   { min: 20000, key: 'legendary', name: '전설' },
   { min: 12000, key: 'epic', name: '영웅' },
