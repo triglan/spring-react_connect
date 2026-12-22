@@ -41,7 +41,7 @@ JPA 수업의 `chap06-spring-data-jpa` REST API 서버에, React 클라이언트
 ```text
 ├─ chap06-spring-data-jpa/   REST API 서버 (Spring Boot, springdoc 적용)
 ├─ api-docs.json             /v3/api-docs 에서 내려받은 API 명세
-├─ docs/frontend-rules.md    프론트엔드 규칙 (1. 화면 디자인 / 2. 서버 통신)
+├─ AGENTS.md                 프론트엔드 규칙 (1. 화면 디자인 / 2. 서버 통신)
 ├─ artboards/                화면 디자인 아트보드 원본 (8장)
 └─ menu-app/                 React 클라이언트
    ├─ design/montage.tokens.json   디자인 토큰 (Montage + 게임 테마 확장)
@@ -108,7 +108,7 @@ npm run dev
 
 ### 3. 프론트엔드 규칙
 
-모든 화면이 같은 규칙을 따르도록 `docs/frontend-rules.md` 를 두 층으로 나눴다.
+모든 화면이 같은 규칙을 따르도록 `AGENTS.md` 를 두 층으로 나눴다.
 
 | 층 | 내용 | 결정 요소 |
 |---|---|---|

@@ -1,4 +1,4 @@
-# 메뉴 관리 — 프론트엔드 규칙
+# 메뉴 관리 — 에이전트 지침
 
 Montage 디자인 토큰으로 화면을 만들고, 로컬 Spring Boot 메뉴 API와 연동하는 React 실습이다.
 API 명세의 기준은 프로젝트 루트의 `api-docs.json`이다.
